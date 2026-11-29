@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>How to Make AI Superhero Photos and Videos From a Selfie | FaceBot</title>
+  <meta name="description" content="Turn one selfie into a superhero photo or a short hero video with FaceBot. What the effect changes, which photos work best, and how to keep your face intact."/>
+  <link rel="canonical" href="https://facebot.dhastudio.xyz/blog/how-to-make-ai-superhero-photos-and-videos.html"/>
+  <meta name="robots" content="index, follow"/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:site_name" content="FaceBot"/>
+  <meta property="og:title" content="How to Make AI Superhero Photos and Videos From a Selfie"/>
+  <meta property="og:description" content="Turn a selfie into a superhero with FaceBot. See what the effect changes, which photos work, and how to make a hero video from the same picture."/>
+  <meta property="og:url" content="https://facebot.dhastudio.xyz/blog/how-to-make-ai-superhero-photos-and-videos.html"/>
+  <meta property="og:image" content="https://facebot.dhastudio.xyz/screenshots/screen1.png"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="How to Make AI Superhero Photos and Videos From a Selfie"/>
+  <meta name="twitter:description" content="Turn a selfie into a superhero with FaceBot. See what the effect changes, which photos work, and how to make a hero video from the same picture."/>
+  <meta name="twitter:image" content="https://facebot.dhastudio.xyz/screenshots/screen1.png"/>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "How to Make AI Superhero Photos and Videos From a Selfie",
+    "description": "Turn one selfie into a superhero photo or a short hero video with FaceBot. What the effect changes, which photos work best, and how to keep your face intact.",
+    "image": "https://facebot.dhastudio.xyz/screenshots/screen1.png",
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-11-30",
+    "author": { "@type": "Organization", "name": "FaceBot Team" },
+    "publisher": { "@type": "Organization", "name": "FaceBot", "logo": { "@type": "ImageObject", "url": "https://facebot.dhastudio.xyz/assets/icon.webp" } },
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://facebot.dhastudio.xyz/blog/how-to-make-ai-superhero-photos-and-videos.html" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://facebot.dhastudio.xyz/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://facebot.dhastudio.xyz/blog.html" },
+      { "@type": "ListItem", "position": 3, "name": "How to Make AI Superhero Photos and Videos From a Selfie" }
+    ]
+  }
+  </script>
+  <link href="../assets/icon.webp" rel="icon" type="image/png"/>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;0,900;1,300&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:      #0a0a0f;
+      --surface: #13131a;
+      --border:  rgba(255,255,255,0.08);
+      --accent:  #6c63ff;
+      --accent2: #ff6584;
+      --text:    #f0f0f5;
+      --muted:   #888899;
+      --radius:  20px;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      overflow-x: hidden;
+    }
+
+    /* ─── NAV ─── */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 48px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(10,10,15,0.85);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .nav-logo img {
+      width: 28px; height: 28px;
+      border-radius: 7px;
+      object-fit: cover;
+    }
+
+    .nav-links { display: flex; gap: 28px; list-style: none; }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--text); }
+
+    /* ─── BREADCRUMB ─── */
+    .breadcrumb {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 24px 0;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .breadcrumb a { color: var(--muted); text-decoration: none; }
+    .breadcrumb a:hover { color: var(--text); }
+
+    /* ─── ARTICLE ─── */
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 24px 80px;
+    }
+
+    article header { margin-bottom: 40px; }
+
+    article h1 {
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      font-weight: 900;
+      letter-spacing: -1px;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .post-meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    article h2 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin: 40px 0 16px;
+      letter-spacing: -0.3px;
+    }
+
+    article h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin: 28px 0 12px;
+    }
+
+    article p { margin-bottom: 18px; color: #c9c9d6; font-weight: 300; }
+    article strong { color: var(--text); font-weight: 500; }
+
+    article img {
+      width: 100%;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      margin: 24px 0;
+      display: block;
+    }
+
+    article a { color: var(--accent); }
+
+    /* ─── CTA ─── */
+    .cta {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 40px 32px;
+      text-align: center;
+      margin-top: 48px;
+    }
+    .cta h2 { margin: 0 0 12px; }
+    .cta p { color: var(--muted); margin-bottom: 24px; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: 14px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      font-family: 'Roboto', sans-serif;
+      text-decoration: none;
+      transition: all 0.2s;
+      background: var(--accent);
+      color: #fff;
+      box-shadow: 0 0 30px rgba(108,99,255,0.4);
+    }
+    .btn:hover { filter: brightness(1.15); transform: translateY(-2px); }
+
+    .store-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 8px; }
+
+    .store-btn {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      transition: transform 0.2s;
+    }
+    .store-btn:hover { transform: translateY(-2px); }
+    .store-btn img { height: 52px; width: auto; display: block; }
+
+    /* ─── RELATED ─── */
+    .related { margin-top: 48px; }
+    .related h2 { margin: 0 0 20px; }
+    .related-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+    }
+    .related-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      text-decoration: none;
+      color: var(--text);
+      display: block;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .related-card:hover { border-color: rgba(108,99,255,0.3); transform: translateY(-2px); }
+    .related-card .r-title { font-size: 0.95rem; font-weight: 700; line-height: 1.4; margin-bottom: 6px; }
+    .related-card .r-meta { font-size: 0.75rem; color: var(--muted); }
+
+    /* ─── FOOTER ─── */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 40px 48px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    footer p { color: var(--muted); font-size: 0.85rem; }
+    footer a { color: var(--muted); text-decoration: none; font-size: 0.85rem; transition: color 0.2s; }
+    footer a:hover { color: var(--text); }
+    .footer-links { display: flex; gap: 24px; }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 640px) {
+      nav { padding: 20px 24px; }
+      .nav-links { display: none; }
+      footer { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="../index.html" class="nav-logo">
+      <img src="../assets/icon.webp" alt="FaceBot icon"/>
+      <span>FaceBot</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../index.html#features">Features</a></li>
+      <li><a href="../index.html#download">Download</a></li>
+      <li><a href="../blog.html">Blog</a></li>
+    </ul>
+  </nav>
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb">
+    <a href="../index.html">Home</a> &nbsp;›&nbsp; <a href="../blog.html">Blog</a> &nbsp;›&nbsp; How to Make AI Superhero Photos and Videos From a Selfie
+  </div>
+
+  <!-- ARTICLE -->
+  <div class="container">
+    <article>
+      <header>
+        <h1>How to Make AI Superhero Photos and Videos From a Selfie</h1>
+        <div class="post-meta">November 30, 2026 · 6 min read</div>
+      </header>
+
+      <p>Superhero transformations are one of the most requested effects in any AI photo app, and one of the easiest to get wrong. Everyone has imagined themselves with a cape, which is why the result gets attention in a feed. FaceBot has a Superhero effect for photos and a second one for video, both built from a single picture of you.</p>
+      <p>This guide covers what the effect actually changes, how to choose a photo that survives the transformation, and how to turn the still version into a short clip worth posting.</p>
+
+      <h2>What the superhero effect changes</h2>
+      <p>The photo version keeps your face and rebuilds everything around it. FaceBot dresses you in a fitted suit with a cape and an emblem, places you on a city rooftop at dusk, and lights the scene with a low golden sun behind the skyline. The costume, the pose, the background and the light are generated. Your identity is not.</p>
+      <p>That distinction matters. This is not a face pasted onto a stock hero. The model works from your photo, so your features, skin tone and expression carry across: if you are smiling in the source image, the hero smiles too.</p>
+
+      <h2>Choose a photo that survives the transformation</h2>
+      <p>Most disappointing results come from the input, not the effect. Four rules cover almost everything.</p>
+      <p><strong>Shoot the face sharp and straight on.</strong> Daylight from a window or open shade is enough. A front-facing photo where your face fills roughly a third of the frame gives the model enough detail to rebuild the costume without drifting away from your features. Very blurry photos are worth fixing first, and our guide on <a href="enhance-blurry-photos-with-ai.html">enhancing blurry photos with AI</a> explains how.</p>
+      <p><strong>Keep one person in the frame.</strong> The superhero scene is built for a solo subject. In a group photo the effect has to decide who the hero is, and it often picks the largest face rather than the person you wanted. Crop before uploading.</p>
+      <p><strong>Wear something plain and keep your shoulders visible.</strong> The suit replaces your clothes, so a t-shirt is fine. What the model needs is the line of your shoulders, because the cape hangs from them. A cropped headshot with no shoulders produces a floating collar.</p>
+      <p><strong>Take the sunglasses off.</strong> Eyes carry most of the likeness. Hidden eyes give you a hero who looks like a mannequin in a costume, and regenerating the same photo will not fix it.</p>
+
+      <h2>Make the superhero photo in FaceBot</h2>
+      <p>Open FaceBot and stay on the Studio screen, the one with the effect tiles. Choose the photo you want to use from your gallery, open the Entertainment section and tap Superhero. The Generate button shows the diamond cost before you commit, so there is no surprise on your balance.</p>
+      <p>A photo transformation comes back quickly compared to video. When it arrives, check three things: the eyes, the hairline and the chest emblem. AI images rarely fail on the big shapes, they fail on small details. A blurred eye or a hairline that does not match your own is worth a second run. An emblem that reads as a made-up symbol usually looks fine at posting size, since nobody expects a real comic book logo.</p>
+      <p>Save the image to your camera roll or share it from the app. If you plan to make the video version, keep the same photo, because you already know it produces a clean face.</p>
+
+      <h2>Turn the same photo into a hero video</h2>
+      <p>The Superhero video effect takes the same idea into motion. The suit materializes on your body, the cape lifts and moves in the wind, and you rise above the city at dusk while the camera stays on you. It is a short cinematic moment, not a scene with dialogue, so plan to add your own music if you post it.</p>
+      <p>Video costs more than a photo and takes longer, which FaceBot warns about on the generation screen: video effects use significantly more graphics power. Do not close the app while it renders. Once the clip appears, watch it once before saving, because motion is where small artifacts show up. A cape that flickers or a shoulder that bends oddly is a sign that the source photo was too soft or too far away.</p>
+      <p>The photo rules above still apply, with one addition: a picture taken at chest height gives better results in motion than a selfie shot from above. The perspective is closer to a camera on a tripod, and the model has less to invent.</p>
+
+      <h2>Getting a hero that still looks like you</h2>
+      <p>Two failures are common with superhero edits. The first is a face that looks like a generic actor in a suit. That almost always traces back to the photo: low light, a face turned three quarters away, or a beauty filter already applied. Retake the shot instead of regenerating the same file.</p>
+      <p>The second is a body that does not match. Capes are wide, shoulders get squared, and a photo that hides your torso can produce odd proportions. A waist-up shot at chest height is the neutral choice.</p>
+      <p>If the likeness problem keeps coming back across effects, the cause is nearly always the same: too little face, too much filter, or motion blur in the source. More light and a closer crop solve most of it. The style itself is fixed by the template, so your only real lever is the photo you bring, which is why a second attempt should start with a better picture rather than a different prompt.</p>
+
+      <h2>What else to try in the same section</h2>
+      <p>Once the cape works, the Entertainment section is worth a browse. Knight, Samurai, Viking and Gladiator follow the same logic with armor instead of spandex. Angel, Vampire and Zombie push the idea toward fantasy and horror. Cyberpunk and Neon go for a night city look, and Toy Figure turns you into a boxed collectible if you prefer the action figure aesthetic to the cape.</p>
+      <p>These effects work on the same principle, so a photo that succeeded with Superhero will usually succeed with all of them. That makes a themed set easy to produce: one good photo, five effects, five different profile pictures for the group chat.</p>
+
+      <h2>Ideas for using the result</h2>
+      <p>A hero portrait works as a profile picture, a reaction image in a group chat, or the cover of a birthday card. The video version is a natural opening shot for a Reels edit, especially when the still plays first and the cape starts moving on the beat.</p>
+      <p>If you like the motion side, our guide on <a href="how-to-make-your-photo-dance-with-ai.html">making your photo dance with AI</a> covers another video effect that pairs well with this one. And if you want a cleaner avatar for a work profile rather than a rooftop, the <a href="how-to-create-an-ai-avatar-from-your-photo.html">AI avatar guide</a> walks through the softer options.</p>
+
+      <p>The full run takes about as long as choosing the photo, with a minute or two on top for the video. Start with a sharp, front-facing selfie, keep one person in the frame, and the cape does the rest.</p>
+
+      <!-- CTA -->
+      <div class="cta">
+        <h2>Ready to try it?</h2>
+        <p>Download FaceBot for free on iOS and Android and make your first AI video in minutes.</p>
+        <div class="store-buttons">
+          <a href="https://apps.apple.com/us/app/id1497436522" class="store-btn">
+            <img src="../assets/appstore.png" alt="Download FaceBot on the App Store"/>
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=io.edia.agerecognitionapp" class="store-btn">
+            <img src="../assets/playstore.png" alt="Get FaceBot on Google Play"/>
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <!-- RELATED -->
+    <section class="related">
+      <h2>Related articles</h2>
+      <div class="related-grid">
+        <a class="related-card" href="how-to-make-ai-fantasy-portraits.html">
+          <div class="r-title">AI Fantasy Portrait Generator: Turn Your Photo into a Hero</div>
+          <div class="r-meta">October 19, 2026</div>
+        </a>
+        <a class="related-card" href="how-to-make-ai-videos-from-photos.html">
+          <div class="r-title">How to Make AI Videos from Your Photos</div>
+          <div class="r-meta">August 25, 2026</div>
+        </a>
+        <a class="related-card" href="why-ai-photo-doesnt-look-like-you.html">
+          <div class="r-title">Why Your AI Photo Doesn't Look Like You (and How to Fix It)</div>
+          <div class="r-meta">October 26, 2026</div>
+        </a>
+      </div>
+    </section>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 FaceBot. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="../index.html">Home</a>
+      <a href="../blog.html">Blog</a>
+      <a href="../privacy-policy.html">Privacy Policy</a>
+      <a href="../terms.html">Terms of Use</a>
+      <a href="mailto:contact@dhastudio.xyz">Contact</a>
+    </div>
+  </footer>
+
+</body>
+</html>
