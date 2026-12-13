@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>What Happens to Your Photos in an AI Photo App | FaceBot</title>
+  <meta name="description" content="Where your selfie goes after you tap generate, what face data an AI app can store, and the questions that reveal whether it handles your photos with care."/>
+  <link rel="canonical" href="https://facebot.dhastudio.xyz/blog/what-happens-to-your-photos-ai-photo-app.html"/>
+  <meta name="robots" content="index, follow"/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:site_name" content="FaceBot"/>
+  <meta property="og:title" content="What Happens to Your Photos in an AI Photo App"/>
+  <meta property="og:description" content="Where your selfie goes after you tap generate, what face data an AI app stores, and how to check any photo app before you upload."/>
+  <meta property="og:url" content="https://facebot.dhastudio.xyz/blog/what-happens-to-your-photos-ai-photo-app.html"/>
+  <meta property="og:image" content="https://facebot.dhastudio.xyz/screenshots/screen1.png"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="What Happens to Your Photos in an AI Photo App"/>
+  <meta name="twitter:description" content="What happens to your photos once you upload them, and how to check any AI photo app."/>
+  <meta name="twitter:image" content="https://facebot.dhastudio.xyz/screenshots/screen1.png"/>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "What Happens to Your Photos in an AI Photo App",
+    "description": "Where your selfie goes after you tap generate, what face data an AI app can store, and the questions that reveal whether it handles your photos with care.",
+    "image": "https://facebot.dhastudio.xyz/screenshots/screen1.png",
+    "datePublished": "2026-12-14",
+    "dateModified": "2026-12-14",
+    "author": { "@type": "Organization", "name": "FaceBot Team" },
+    "publisher": { "@type": "Organization", "name": "FaceBot", "logo": { "@type": "ImageObject", "url": "https://facebot.dhastudio.xyz/assets/icon.webp" } },
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://facebot.dhastudio.xyz/blog/what-happens-to-your-photos-ai-photo-app.html" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://facebot.dhastudio.xyz/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://facebot.dhastudio.xyz/blog.html" },
+      { "@type": "ListItem", "position": 3, "name": "What Happens to Your Photos in an AI Photo App" }
+    ]
+  }
+  </script>
+  <link href="../assets/icon.webp" rel="icon" type="image/png"/>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;0,900;1,300&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:      #0a0a0f;
+      --surface: #13131a;
+      --border:  rgba(255,255,255,0.08);
+      --accent:  #6c63ff;
+      --accent2: #ff6584;
+      --text:    #f0f0f5;
+      --muted:   #888899;
+      --radius:  20px;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      overflow-x: hidden;
+    }
+
+    /* ─── NAV ─── */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 48px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(10,10,15,0.85);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .nav-logo img {
+      width: 28px; height: 28px;
+      border-radius: 7px;
+      object-fit: cover;
+    }
+
+    .nav-links { display: flex; gap: 28px; list-style: none; }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--text); }
+
+    /* ─── BREADCRUMB ─── */
+    .breadcrumb {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 24px 0;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .breadcrumb a { color: var(--muted); text-decoration: none; }
+    .breadcrumb a:hover { color: var(--text); }
+
+    /* ─── ARTICLE ─── */
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 24px 80px;
+    }
+
+    article header { margin-bottom: 40px; }
+
+    article h1 {
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      font-weight: 900;
+      letter-spacing: -1px;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .post-meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    article h2 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin: 40px 0 16px;
+      letter-spacing: -0.3px;
+    }
+
+    article h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin: 28px 0 12px;
+    }
+
+    article p { margin-bottom: 18px; color: #c9c9d6; font-weight: 300; }
+    article strong { color: var(--text); font-weight: 500; }
+
+    article img {
+      width: 100%;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      margin: 24px 0;
+      display: block;
+    }
+
+    article a { color: var(--accent); }
+
+    /* ─── CTA ─── */
+    .cta {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 40px 32px;
+      text-align: center;
+      margin-top: 48px;
+    }
+    .cta h2 { margin: 0 0 12px; }
+    .cta p { color: var(--muted); margin-bottom: 24px; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: 14px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      font-family: 'Roboto', sans-serif;
+      text-decoration: none;
+      transition: all 0.2s;
+      background: var(--accent);
+      color: #fff;
+      box-shadow: 0 0 30px rgba(108,99,255,0.4);
+    }
+    .btn:hover { filter: brightness(1.15); transform: translateY(-2px); }
+
+    .store-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 8px; }
+
+    .store-btn {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      transition: transform 0.2s;
+    }
+    .store-btn:hover { transform: translateY(-2px); }
+    .store-btn img { height: 52px; width: auto; display: block; }
+
+    /* ─── RELATED ─── */
+    .related { margin-top: 48px; }
+    .related h2 { margin: 0 0 20px; }
+    .related-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+    }
+    .related-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      text-decoration: none;
+      color: var(--text);
+      display: block;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .related-card:hover { border-color: rgba(108,99,255,0.3); transform: translateY(-2px); }
+    .related-card .r-title { font-size: 0.95rem; font-weight: 700; line-height: 1.4; margin-bottom: 6px; }
+    .related-card .r-meta { font-size: 0.75rem; color: var(--muted); }
+
+    /* ─── FOOTER ─── */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 40px 48px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    footer p { color: var(--muted); font-size: 0.85rem; }
+    footer a { color: var(--muted); text-decoration: none; font-size: 0.85rem; transition: color 0.2s; }
+    footer a:hover { color: var(--text); }
+    .footer-links { display: flex; gap: 24px; }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 640px) {
+      nav { padding: 20px 24px; }
+      .nav-links { display: none; }
+      footer { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="../index.html" class="nav-logo">
+      <img src="../assets/icon.webp" alt="FaceBot icon"/>
+      <span>FaceBot</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../index.html#features">Features</a></li>
+      <li><a href="../index.html#download">Download</a></li>
+      <li><a href="../blog.html">Blog</a></li>
+    </ul>
+  </nav>
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb">
+    <a href="../index.html">Home</a> &nbsp;›&nbsp; <a href="../blog.html">Blog</a> &nbsp;›&nbsp; What Happens to Your Photos in an AI Photo App
+  </div>
+
+  <!-- ARTICLE -->
+  <div class="container">
+    <article>
+      <header>
+        <h1>What Happens to Your Photos in an AI Photo App</h1>
+        <div class="post-meta">December 14, 2026 · 7 min read</div>
+      </header>
+
+      <p>You pick a selfie, tap a style, wait a few seconds, and a version of your face appears somewhere it has never been. In that gap, your photo left your phone. Most people never think about that part, because the interesting part is always the result.</p>
+
+      <p>This guide covers the part nobody screenshots: what an AI photo app can do with a picture of your face, what a careful app will never do, and how to tell the difference before you upload a photo of yourself or of someone you love.</p>
+
+      <h2>Your photo is uploaded, because it has to be</h2>
+      <p>A convincing face transformation needs a generative model far larger than a phone can run in a few seconds. When you tap generate, the app sends your photo over the internet to a machine that does the work, then sends the result back. FaceBot works this way, and so does almost every app that returns a realistic image in under a minute.</p>
+
+      <p>The upload is not a scandal. A photo app receives the photo you asked it to transform, the way a repair shop receives the phone you bring in. What matters is what happens afterwards, and there the gap between apps is enormous. Some return the result and delete the file on a schedule. Others keep it to train their models.</p>
+
+      <h2>Face data means three different things</h2>
+      <p>The phrase covers three things that behave very differently.</p>
+
+      <p><strong>The photo.</strong> An image, which a model needs in order to produce another image.</p>
+
+      <p><strong>The attributes derived from it.</strong> An estimated age range, keywords describing the background, the position of the face in the frame. FaceBot stores these with your history entry so the app can show you what it did.</p>
+
+      <p><strong>The biometric template.</strong> Also called a faceprint or an embedding: a mathematical summary of a face that can be compared with other faces to check whether two photos show the same person.</p>
+
+      <p>The first two are the normal cost of any face transformation. The third changes the deal. A faceprint is what lets one database of faces be matched against another, which turns a photo uploaded for a joke into a key. An app that only needs to render an image has no reason to build one.</p>
+
+      <h2>Three questions that reveal how an app treats your face</h2>
+      <p>Skip the landing page and open the privacy policy. Three specific answers tell you more than any list of features.</p>
+
+      <p><strong>How long is the photo kept?</strong> Look for a number of days. "For as long as necessary" and "while your account is active" mean nobody put a limit on it. FaceBot keeps uploaded photos and generated media for 180 days, then deletes them automatically.</p>
+
+      <p><strong>Who else receives the file, and when?</strong> The question is not whether outside providers exist, but whether the policy names them and says when they get your photo. FaceBot names Google Cloud and Firebase for hosting, Everypixel for the age estimate, and fal.ai, Runware and OpenAI when a generation uses one of them. The age service gets a signed, read-only link and does not store the images it processes.</p>
+
+      <p><strong>Can you delete it without asking anyone?</strong> If the only path is an email to support, the real answer is no. You should be able to erase one result in the app, and to close your account from the settings, on your own.</p>
+
+      <h2>What FaceBot does with your photo, concretely</h2>
+      <p>Here are the facts as they are published.</p>
+
+      <p>Your photo is stored with Google Cloud in the European Union, encrypted in transit and at rest. The age estimate comes back from Everypixel. The generative providers receive the photo, or a signed link to it, only for the generation you requested, and they are not allowed to use it for their own advertising.</p>
+
+      <p>FaceBot does not build a faceprint, does not run facial recognition, and does not compare your face with anyone else's. It does not sell photos or face data, and does not use them to target ads. Uploaded photos and results are deleted after 180 days. You can delete a single item from your History, delete your account in the settings, or email contact@dhastudio.xyz, and deletion requests are completed within 30 days. The app is not intended for children under 13.</p>
+
+      <p>All of that is published, dated November 20, 2026, and open to correction. That is the standard to apply to every photo app, ours included.</p>
+
+      <h2>What you control, whatever the app does</h2>
+      <p>The app is half of the story. A few habits handle the rest.</p>
+
+      <p><strong>Clear your history.</strong> A folder full of faces is convenient for a week and unnecessary after that. Deleting results you no longer need shrinks what exists of you anywhere.</p>
+
+      <p><strong>Ask before uploading someone else's face.</strong> A partner, a friend, a parent. Consent is the uploader's job, not the app's, and a result that started as a joke is hard to pull back once it circulates.</p>
+
+      <p><strong>Treat a published result as public.</strong> The moment you post it, anyone who sees it can save it. No privacy policy protects a file you chose to publish.</p>
+
+      <p><strong>Check the policy date.</strong> A document last updated three years ago describes an app that no longer exists. Rules around faces change, and a current date is the cheapest signal that someone is paying attention.</p>
+
+      <h2>Better results come from trusting the process</h2>
+      <p>When you do not know what happens to a photo, you upload the least interesting one you have, avoid close angles, and skip effects that need a clear, well lit face. The output looks worse and you blame the app. When you know the file is deleted on a schedule and that no faceprint exists, you take the extra photo and get the transformation you wanted. If your source images are the weak point, the guide on <a href="enhance-blurry-photos-with-ai.html">enhancing blurry photos with AI</a> covers the inputs that fail most often, and the walkthrough on <a href="how-to-bring-old-family-photos-to-life-with-ai.html">bringing old family photos to life</a> shows how older images behave.</p>
+
+      <h2>Before you install the next one</h2>
+      <p>The next app you try will ask for access to your library, maybe to your camera, and will return a result in seconds. Two minutes of reading before you tap allow is a better investment than an afternoon of cleanup. Find the retention number, the list of providers, the deletion path, and whether the policy allows training on your photos. If one of those is missing, the document was written to be vague on purpose, and that is your answer.</p>
+
+      <p>The same applies to video, where a clip costs more computing than an image and the file stays on a server longer. Our <a href="how-to-make-ai-videos-from-photos.html">photo to video guide</a> starts from a clean source image for that reason: the less the model has to guess, the more the result looks like you.</p>
+
+      <p>None of this makes a transformation less fun. It means that when your face shows up somewhere new, you know who asked for it, how long it stays, and how to take it back. That is a better starting point than any trend.</p>
+
+      <!-- CTA -->
+      <div class="cta">
+        <h2>Ready to try it?</h2>
+        <p>Download FaceBot for free on iOS and Android and make your first AI video in minutes.</p>
+        <div class="store-buttons">
+          <a href="https://apps.apple.com/us/app/id1497436522" class="store-btn">
+            <img src="../assets/appstore.png" alt="Download FaceBot on the App Store"/>
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=io.edia.agerecognitionapp" class="store-btn">
+            <img src="../assets/playstore.png" alt="Get FaceBot on Google Play"/>
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <!-- RELATED -->
+    <section class="related">
+      <h2>Related articles</h2>
+      <div class="related-grid">
+        <a class="related-card" href="why-ai-photo-doesnt-look-like-you.html">
+          <div class="r-title">Why Your AI Photo Doesn't Look Like You (and How to Fix It)</div>
+          <div class="r-meta">October 26, 2026</div>
+        </a>
+        <a class="related-card" href="ai-photo-app-vs-photoshop.html">
+          <div class="r-title">AI Photo App vs Photoshop: Which One Do You Need?</div>
+          <div class="r-meta">November 2, 2026</div>
+        </a>
+        <a class="related-card" href="how-to-create-an-ai-avatar-from-your-photo.html">
+          <div class="r-title">How to Create an AI Avatar from Your Photo</div>
+          <div class="r-meta">October 8, 2026</div>
+        </a>
+      </div>
+    </section>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 FaceBot. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="../index.html">Home</a>
+      <a href="../blog.html">Blog</a>
+      <a href="../privacy-policy.html">Privacy Policy</a>
+      <a href="../terms.html">Terms of Use</a>
+      <a href="mailto:contact@dhastudio.xyz">Contact</a>
+    </div>
+  </footer>
+
+</body>
+</html>
